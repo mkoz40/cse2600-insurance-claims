@@ -1,19 +1,19 @@
 # Results
 
-[Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Home) · [Data](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Data) · [Modeling Techniques](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Modeling-Techniques) · [Discussion](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Discussion)
+[Back to Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki)
 
-## Regression Results
+## Visualizations
 
-<!-- TODO: Report verified regression metrics and their evaluation method. -->
+<!-- TODO: Select plots and explain what each shows. -->
 
-## Gradient Boosting Results
+[Figures](https://github.com/mkoz40/cse2600-insurance-claims/tree/main/figures)
 
-<!-- TODO: Identify the source and verification status of GBM metrics. -->
+## Evaluation Metrics
 
-## Model Comparison
+<!-- TODO: Report metrics and distinguish the holdout split from cross-validation. -->
 
-<!-- TODO: Compare models evaluated under the same protocol. -->
+[Regression metrics](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/VALIDATION.md) · [Final presentation (PDF)](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/presentation/CSE%202600%20Presentation.pdf)
 
-## Diagnostics
+## Method Comparison
 
-<!-- TODO: Insert and discuss diagnostic plots. -->
+<!-- TODO: Compare the methods under the same evaluation conditions. -->

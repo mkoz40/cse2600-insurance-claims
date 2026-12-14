@@ -1,19 +1,17 @@
 # Data
 
-[Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Home) · [Modeling Techniques](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Modeling-Techniques) · [Results](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Results) · [Discussion](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Discussion)
+[Back to Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki)
 
-## Source and Scope
+## Important Features
 
-<!-- TODO: Verify the source, provenance, and permitted use. -->
+<!-- TODO: Identify the target and explain the key predictors. -->
 
-## Variables and Target
+[Dataset and source](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/data/README.md)
 
-<!-- TODO: Define the response and candidate predictors. -->
+## Preprocessing
 
-## Data Preparation
+<!-- TODO: Describe how variables were selected, checked, and encoded. -->
 
-<!-- TODO: Document data checks, exclusions, and encoding. -->
+## Relevance and Credibility
 
-## Exploratory Analysis
-
-<!-- TODO: Select and describe the relevant figures. -->
+<!-- TODO: Explain why the data fit the question and assess the source’s credibility. -->

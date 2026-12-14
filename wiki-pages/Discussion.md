@@ -1,19 +1,15 @@
 # Discussion
 
-[Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Home) · [Data](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Data) · [Modeling Techniques](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Modeling-Techniques) · [Results](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Results)
+[Back to Home](https://github.com/mkoz40/cse2600-insurance-claims/wiki)
 
-## Interpretation
+## What Worked
 
-<!-- TODO: Relate the findings to the research question. -->
+<!-- TODO: Identify what worked well and explain why. -->
 
-## Limitations
+## Potential Improvements
 
-<!-- TODO: Discuss data and modeling limitations. -->
+<!-- TODO: Describe limitations and how to address them. -->
 
-## Future Work
+## Future Research Questions
 
-<!-- TODO: Outline potential extensions. -->
-
-## Conclusion
-
-<!-- TODO: Summarize the supported conclusions. -->
+<!-- TODO: Propose questions for further study. -->
