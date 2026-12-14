@@ -8,7 +8,7 @@ Michael Kozikowski, James Berry, and Justin Frenkel
 
 How accurately can we predict the total amount an insurer pays in claims? We compared multiple linear regression and gradient boosting using an [insurance dataset](data/README.md) with 100,000 records and 54 variables. The target, `total_claims_paid`, measures payments in dollars for each record.
 
-The two Python scripts fit regression models. Both examine how the relationship between medical visits and claim payments varies with the number of chronic conditions. The second model also includes visits squared and an interaction between visits and annual premium. The presentation covers the gradient boosting results.
+The two Python scripts fit regression models. Both examine how the relationship between medical visits and claim payments varies with the number of chronic conditions. The second model also includes visits squared and an interaction between visits and annual premium.
 
 ## Run the regressions
 
