@@ -4,7 +4,7 @@
 
 Michael Kozikowski, James Berry, and Justin Frenkel
 
-[Final presentation (PDF)](presentation/CSE%202600%20Presentation.pdf) · [Validation results](VALIDATION.md) · [Project Wiki](https://github.com/mkoz40/cse2600-insurance-claims/wiki)
+[Final presentation (PDF)](presentation/CSE%202600%20Presentation.pdf) · [Project Wiki](https://github.com/mkoz40/cse2600-insurance-claims/wiki)
 
 How accurately can we predict the total amount an insurer pays in claims? We compared multiple linear regression and gradient boosting using an [insurance dataset](data/README.md) with 100,000 records and 54 variables. The target, `total_claims_paid`, measures payments in dollars for each record.
 

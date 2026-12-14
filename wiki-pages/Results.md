@@ -12,7 +12,7 @@
 
 <!-- TODO: Report metrics and distinguish the holdout split from cross-validation. -->
 
-[Regression metrics](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/VALIDATION.md) · [Final presentation (PDF)](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/presentation/CSE%202600%20Presentation.pdf)
+[Final presentation (PDF)](https://github.com/mkoz40/cse2600-insurance-claims/blob/main/presentation/CSE%202600%20Presentation.pdf)
 
 ## Method Comparison
 
