@@ -5,14 +5,15 @@ import pandas as pd
 from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.pyplot import subplots
-import statsmodels.api as sm
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import GradientBoostingRegressor as GBR
 from sklearn.model_selection import GridSearchCV
 
 seed = 10
 
-insurance = pd.read_csv(Path(__file__).with_name("medical_insurance.csv"))
+ROOT = Path(__file__).resolve().parents[1]
+FIGURES = ROOT / "figures"
+insurance = pd.read_csv(ROOT / "data" / "medical_insurance.csv")
 
 indep_vars = ["annual_premium", "visits_last_year", "network_tier"]
 
@@ -27,10 +28,6 @@ X_train, X_test, y_train, y_test, Train, Test = train_test_split(
     test_size=0.33,
     shuffle=True
 )
-
-X_train.corr().style.background_gradient(cmap="coolwarm", vmin=-1, vmax=1)
-
-Train.describe()
 
 features = [col for col in X_train.columns if col != "const"]
 
@@ -55,7 +52,7 @@ def gbm_progress(model_name, X_test, y_test):
     for idx, y_ in enumerate(model_name.staged_predict(X_test)):
         test_error[idx] = np.mean((y_test - y_) ** 2)
 
-    plot_idx = np.arange(model_name.train_score_.shape[0])
+    plot_idx = np.arange(1, model_name.n_estimators_ + 1)
 
     ax = subplots(figsize=(8, 8))[1]
 
@@ -63,17 +60,18 @@ def gbm_progress(model_name, X_test, y_test):
         plot_idx,
         model_name.train_score_,
         "b",
-        label="Training"
+        label="Training (in-bag)"
     )
 
     ax.plot(
         plot_idx,
         test_error,
         "r",
-        label="Test"
+        label="Test (before clipping)"
     )
 
     ax.legend()
+    return ax
 
 
 def get_best_gbm(X, y, results_path="gridsearch_results.pkl", force_retrain=True):
@@ -161,8 +159,10 @@ print(f"Test RMSE: ${mse_best ** 0.5:,.2f}")
 print(f"Test MAE: ${mean_absolute_error(y_test, y_pred):,.2f}")
 print(f"Test R²: {r2_score(y_test, y_pred):.3f}")
 
-gbm_progress(best_model, X_test[features], y_test)
-plt.title("GBM Training vs. Test MSE")
-plt.xlabel("Number of Trees")
-plt.ylabel("MSE")
-plt.show()
+ax = gbm_progress(best_model, X_test[features], y_test)
+ax.set_title("GBM Training vs. Test MSE")
+ax.set_xlabel("Number of Trees")
+ax.set_ylabel("Mean Squared Error")
+FIGURES.mkdir(exist_ok=True)
+ax.figure.savefig(FIGURES / "gbm_training_mse.png", dpi=150, bbox_inches="tight")
+plt.close(ax.figure)
