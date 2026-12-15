@@ -14,8 +14,6 @@ How accurately can we predict the total amount an insurer pays in claims? We com
 - [linear_improved.py](src/linear_improved.py) adds visits squared and an interaction between annual premium and visits.
 - [gradient_boosting_model.py](src/gradient_boosting_model.py) fits boosted trees using annual premium, visits in the previous year, and network tier.
 
-All three scripts reserve 33% of records for testing. The GBM also uses five-fold cross-validation on the training set. Its predictors and evaluation differ from the presentation, so the test scores are not directly comparable.
-
 ## Run the models
 
 From the repository root, use Python 3.13 and run the following commands.
