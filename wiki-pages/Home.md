@@ -15,3 +15,4 @@
 3. [Modeling Techniques](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Modeling-Techniques)
 4. [Results](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Results)
 5. [Discussion](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Discussion)
+6. [Conclusion](https://github.com/mkoz40/cse2600-insurance-claims/wiki/Conclusion)
